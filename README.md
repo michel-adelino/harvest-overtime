@@ -1,12 +1,8 @@
 # harvest-overtime ⏰
-
-[![npm version](https://badge.fury.io/js/harvest-overtime.svg)](https://badge.fury.io/js/harvest-overtime)
-[![Build Status](https://github.com/flandrade/harvest-overtime/workflows/harvest-overtime/badge.svg)](https://github.com/flandrade/harvest-overtime/actions)
-
 Command-line interface to calculate employee's overtime with [Harvest's CSV reports](https://www.getharvest.com/features/projects). [Harvest](https://www.getharvest.com/)
 is a service that provides time tracking and online invoicing tools for freelancers and small businesses.
 
-Built with TypeScript and Node.js. Star me on GitHub — thanks! ⭐
+Built with TypeScript and Node.js.
 
 - [harvest-overtime ⏰](#harvest-overtime-)
   - [✨ Features and Limitations](#-features-and-limitations)
@@ -47,7 +43,7 @@ should include at least the following data:
 - **"Date":** the employees' date entries from Harvest.
 - **"Hours":** the employees' hours entries from Harvest.
 
-Please make sure your CSV is using these headers. See an [example](https://raw.githubusercontent.com/flandrade/harvest-overtime/master/harvest-example.csv).
+Please make sure your CSV is using these headers. See [harvest-example.csv](./harvest-example.csv) for an example.
 
 ## 🚀 How to Install
 
@@ -187,12 +183,10 @@ Output file: report.csv
 - [Install the npm CLI](https://npme.npmjs.com/docs/cli/installation.html)
 - [How to use and generate time reports on Harvest](https://help.getharvest.com/harvest/reports/managing-harvest-reports/time-report/)
 - [Using time tracking to prevent burnout on your team](https://www.getharvest.com/resources/using-time-tracking-to-prevent-burnout-on-your-team)
-- Open [an issue](https://github.com/flandrade/harvest-overtime/issues)
 
 ## 📣 Feedback
 
-If you have any suggestions or want to let me know what you think of this tool, feel free to open
-[an issue](https://github.com/flandrade/harvest-overtime/issues).
+Suggestions and bug reports are welcome via the repository issue tracker.
 
 ## License
 
